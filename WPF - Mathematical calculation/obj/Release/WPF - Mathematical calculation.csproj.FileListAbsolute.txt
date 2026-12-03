@@ -1,0 +1,15 @@
+D:\Praktika\WPF - Mathematical calculation\WPF - Mathematical calculation\bin\Release\WPF - Mathematical calculation.exe.config
+D:\Praktika\WPF - Mathematical calculation\WPF - Mathematical calculation\bin\Release\WPF - Mathematical calculation.exe
+D:\Praktika\WPF - Mathematical calculation\WPF - Mathematical calculation\bin\Release\WPF - Mathematical calculation.pdb
+D:\Praktika\WPF - Mathematical calculation\WPF - Mathematical calculation\obj\Release\WPF - Mathematical calculation.csproj.AssemblyReference.cache
+D:\Praktika\WPF - Mathematical calculation\WPF - Mathematical calculation\obj\Release\MainWindow.g.cs
+D:\Praktika\WPF - Mathematical calculation\WPF - Mathematical calculation\obj\Release\App.g.cs
+D:\Praktika\WPF - Mathematical calculation\WPF - Mathematical calculation\obj\Release\WPF - Mathematical calculation_MarkupCompile.cache
+D:\Praktika\WPF - Mathematical calculation\WPF - Mathematical calculation\obj\Release\WPF - Mathematical calculation_MarkupCompile.lref
+D:\Praktika\WPF - Mathematical calculation\WPF - Mathematical calculation\obj\Release\MainWindow.baml
+D:\Praktika\WPF - Mathematical calculation\WPF - Mathematical calculation\obj\Release\WPF - Mathematical calculation.g.resources
+D:\Praktika\WPF - Mathematical calculation\WPF - Mathematical calculation\obj\Release\WPF___Mathematical_calculation.Properties.Resources.resources
+D:\Praktika\WPF - Mathematical calculation\WPF - Mathematical calculation\obj\Release\WPF - Mathematical calculation.csproj.GenerateResource.cache
+D:\Praktika\WPF - Mathematical calculation\WPF - Mathematical calculation\obj\Release\WPF - Mathematical calculation.csproj.CoreCompileInputs.cache
+D:\Praktika\WPF - Mathematical calculation\WPF - Mathematical calculation\obj\Release\WPF - Mathematical calculation.exe
+D:\Praktika\WPF - Mathematical calculation\WPF - Mathematical calculation\obj\Release\WPF - Mathematical calculation.pdb
